@@ -10,6 +10,9 @@ The objective of this project is to:
 - Provide explainable insights into why a customer is likely to churn
 - Estimate expected customer lifetime value through survival modeling
 
+## Customer Churn Prediction App
+<img src = "https://github.com/Krishnam15/customer-churn-prediction-and-survival-analysis/blob/main/app-pic.png">
+
 ## Solution Overview
 This project combines **survival analysis** and **machine learning–based churn prediction** to model both *when* a customer is likely to churn and *whether* they will churn.
 
