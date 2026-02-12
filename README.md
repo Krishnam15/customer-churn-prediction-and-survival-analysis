@@ -1,7 +1,7 @@
 # Customer Survival Analysis and Churn Prediction
 
 ## Problem Statement
-Customer churn is a critical business problem across subscription-based industries such as telecom, SaaS, insurance, and media services. Retaining existing customers is significantly more cost-effective than acquiring new ones, making churn prediction and customer lifetime estimation essential for data-driven decision making.
+Customer churn is a critical business problem across subscription-based industries such as telecom, SaaS, insurance, and media services. Retaining existing customers is significantly more cost-effective than acquiring new ones, making churn prediction and customer lifetime value estimation essential for data-driven decision-making.
 
 The objective of this project is to:
 - Analyze customer churn behavior over time
@@ -110,8 +110,3 @@ This layer bridges model outputs with business-facing insights.
 - Provided explainable, customer-level insights into churn drivers
 - Demonstrated an end-to-end ML workflow from analysis to deployment
 
-## Future Improvements
-- Incorporate time-varying covariates in survival models
-- Extend churn prediction with gradient boosting models
-- Add cohort-level churn monitoring
-- Improve UI and deployment scalability
